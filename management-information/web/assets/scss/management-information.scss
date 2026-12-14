@@ -10,6 +10,10 @@ $moj-assets-path: "/supervision/management-information/assets/";
     padding: 0 15px;
   }
 
+  .govuk-footer__crown {
+    margin-bottom: 5px;
+  }
+
   .govuk-main-wrapper {
     padding-top: 0;
     background: govuk-functional-colour("body-background");
